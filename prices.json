@@ -1,18 +1,18 @@
 {
-  "last_update": "2026-12-17",
+  "last_update": "2026-12-18",
   "top_offers": [
     {
-      "dep": "2027-08-09",
-      "ret": "2027-08-27",
-      "price": 732.18,
+      "dep": "2027-08-15",
+      "ret": "2027-09-03",
+      "price": 718.59,
       "airline_code": "IB",
       "airline_name": "Iberia",
       "stops": 0
     },
     {
-      "dep": "2027-08-09",
-      "ret": "2027-08-27",
-      "price": 739.84,
+      "dep": "2027-08-15",
+      "ret": "2027-09-03",
+      "price": 720.69,
       "airline_code": "BA",
       "airline_name": "British Airways",
       "stops": 0
@@ -20,33 +20,17 @@
     {
       "dep": "2027-08-06",
       "ret": "2027-08-22",
-      "price": 744.44,
-      "airline_code": "IB",
-      "airline_name": "Iberia",
+      "price": 727.52,
+      "airline_code": "BA",
+      "airline_name": "British Airways",
       "stops": 0
     }
   ],
   "all_offers": [
     {
-      "dep": "2027-08-09",
-      "ret": "2027-08-27",
-      "price": 732.18,
-      "airline_code": "IB",
-      "airline_name": "Iberia",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-09",
-      "ret": "2027-08-27",
-      "price": 739.84,
-      "airline_code": "BA",
-      "airline_name": "British Airways",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-06",
-      "ret": "2027-08-22",
-      "price": 744.44,
+      "dep": "2027-08-15",
+      "ret": "2027-09-03",
+      "price": 718.59,
       "airline_code": "IB",
       "airline_name": "Iberia",
       "stops": 0
@@ -54,47 +38,23 @@
     {
       "dep": "2027-08-15",
       "ret": "2027-09-03",
-      "price": 746.52,
-      "airline_code": "IB",
-      "airline_name": "Iberia",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-15",
-      "ret": "2027-09-03",
-      "price": 749.2,
+      "price": 720.69,
       "airline_code": "BA",
       "airline_name": "British Airways",
       "stops": 0
     },
     {
-      "dep": "2027-08-18",
-      "ret": "2027-09-04",
-      "price": 751.04,
-      "airline_code": "IB",
-      "airline_name": "Iberia",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-03",
-      "ret": "2027-08-20",
-      "price": 762.24,
+      "dep": "2027-08-06",
+      "ret": "2027-08-22",
+      "price": 727.52,
       "airline_code": "BA",
       "airline_name": "British Airways",
       "stops": 0
     },
     {
-      "dep": "2027-08-18",
-      "ret": "2027-09-04",
-      "price": 769.04,
-      "airline_code": "BA",
-      "airline_name": "British Airways",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-12",
+      "dep": "2027-08-09",
       "ret": "2027-08-27",
-      "price": 771.4,
+      "price": 728.35,
       "airline_code": "BA",
       "airline_name": "British Airways",
       "stops": 0
@@ -102,15 +62,7 @@
     {
       "dep": "2027-08-03",
       "ret": "2027-08-20",
-      "price": 774.11,
-      "airline_code": "IB",
-      "airline_name": "Iberia",
-      "stops": 0
-    },
-    {
-      "dep": "2027-08-12",
-      "ret": "2027-08-27",
-      "price": 775.63,
+      "price": 733.92,
       "airline_code": "IB",
       "airline_name": "Iberia",
       "stops": 0
@@ -118,7 +70,23 @@
     {
       "dep": "2027-08-06",
       "ret": "2027-08-22",
-      "price": 783.74,
+      "price": 743.8,
+      "airline_code": "IB",
+      "airline_name": "Iberia",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-09",
+      "ret": "2027-08-27",
+      "price": 750.69,
+      "airline_code": "IB",
+      "airline_name": "Iberia",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-03",
+      "ret": "2027-08-20",
+      "price": 754.27,
       "airline_code": "BA",
       "airline_name": "British Airways",
       "stops": 0
@@ -126,66 +94,98 @@
     {
       "dep": "2027-08-12",
       "ret": "2027-08-27",
-      "price": 1467.81,
+      "price": 770.43,
+      "airline_code": "BA",
+      "airline_name": "British Airways",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-18",
+      "ret": "2027-09-04",
+      "price": 771.91,
+      "airline_code": "BA",
+      "airline_name": "British Airways",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 776.01,
+      "airline_code": "IB",
+      "airline_name": "Iberia",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-18",
+      "ret": "2027-09-04",
+      "price": 778.84,
+      "airline_code": "IB",
+      "airline_name": "Iberia",
+      "stops": 0
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 1321.48,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 1373.76,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-09",
+      "ret": "2027-08-27",
+      "price": 1426.03,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-09",
+      "ret": "2027-08-27",
+      "price": 1426.03,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 1426.03,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 1436.3,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
+      "stops": 2
+    },
+    {
+      "dep": "2027-08-12",
+      "ret": "2027-08-27",
+      "price": 1468.14,
       "airline_code": "UA",
       "airline_name": "",
       "stops": 4
     },
     {
-      "dep": "2027-08-18",
-      "ret": "2027-09-04",
-      "price": 1497.0,
-      "airline_code": "IB",
-      "airline_name": "",
+      "dep": "2027-08-09",
+      "ret": "2027-08-27",
+      "price": 1478.31,
+      "airline_code": "AC",
+      "airline_name": "Air Canada",
       "stops": 2
-    },
-    {
-      "dep": "2027-08-18",
-      "ret": "2027-09-04",
-      "price": 1497.0,
-      "airline_code": "IB",
-      "airline_name": "",
-      "stops": 2
-    },
-    {
-      "dep": "2027-08-03",
-      "ret": "2027-08-20",
-      "price": 1497.81,
-      "airline_code": "AA",
-      "airline_name": "",
-      "stops": 4
-    },
-    {
-      "dep": "2027-08-03",
-      "ret": "2027-08-20",
-      "price": 1497.81,
-      "airline_code": "AA",
-      "airline_name": "",
-      "stops": 4
-    },
-    {
-      "dep": "2027-08-03",
-      "ret": "2027-08-20",
-      "price": 1497.81,
-      "airline_code": "AA",
-      "airline_name": "",
-      "stops": 4
-    },
-    {
-      "dep": "2027-08-03",
-      "ret": "2027-08-20",
-      "price": 1497.81,
-      "airline_code": "AA",
-      "airline_name": "",
-      "stops": 4
-    },
-    {
-      "dep": "2027-08-06",
-      "ret": "2027-08-22",
-      "price": 1497.81,
-      "airline_code": "AA",
-      "airline_name": "",
-      "stops": 4
     }
   ]
 }
